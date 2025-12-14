@@ -1,0 +1,11 @@
+EmployeeID,JobTitle,Department,Salary
+101,Software Engineer,Engineering,115000
+102,Data Analyst,Data Science,85000
+103,UX Designer,Product,92000
+104,Project Manager,Operations,105000
+105,Marketing Specialist,Marketing,78000
+106,QA Tester,Engineering,72000
+107,DevOps Engineer,Engineering,130000
+108,Financial Analyst,Finance,95000
+109,Human Resources Manager,HR,98000
+110,Sales Representative,Sales,80000
